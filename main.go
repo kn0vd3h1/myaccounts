@@ -1,5 +1,7 @@
 package main
 
+import "C"
+
 import (
 	"crypto/rsa"
 	"crypto/x509"
